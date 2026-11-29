@@ -11,7 +11,6 @@ from pydantic import BaseModel, Field, field_validator
 # Provider -> (secret holding its API key, model). Groq's free plan includes the gpt-oss models.
 PROVIDERS = {
     "OpenAI": ("OPENAI_API_KEY", "gpt-4.1-mini"),
-    "Gemini": ("GOOGLE_API_KEY", "gemini-2.5-flash"),
     "Groq": ("GROQ_API_KEY", "openai/gpt-oss-120b"),
 }
 

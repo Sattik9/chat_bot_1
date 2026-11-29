@@ -50,9 +50,9 @@ def run(cmd):
 with st.sidebar:
     provider = st.selectbox("LLM provider", list(llm_parser.PROVIDERS))
     key_name = llm_parser.PROVIDERS[provider][0]
-    typed_key = st.text_input(f"{provider} API key", type="password", placeholder="Uses secrets.toml if empty")
+    # typed_key = st.text_input(f"{provider} API key", type="password", placeholder="Uses secrets.toml if empty")
     # strip(): a stray space from copy-paste makes the request fail with a misleading "Connection error".
-    api_key = str(typed_key or secret(key_name) or "").strip()
+    api_key = str(secret(key_name) or "").strip()
     st.caption("Assignment prompts: copy one into the chat box.")
     for example in EXAMPLES:
         st.code(example, language=None, wrap_lines=True)

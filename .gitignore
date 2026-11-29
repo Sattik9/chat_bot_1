@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+# API keys live here; never commit it
+.streamlit/secrets.toml
+# The app creates a fresh database on first run
+*.sqlite3
